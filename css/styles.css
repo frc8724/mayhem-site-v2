@@ -1098,3 +1098,40 @@ textarea {
   border-color: var(--teal-dark);
   background: #f3faf9;
 }
+
+/* Equal-size logo tiles for the non-featured sponsors. */
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.sponsor-grid .sponsor-card {
+  min-width: 0;
+}
+
+.sponsor-grid .sponsor-logo {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 116px;
+  padding: 8px;
+}
+
+@media (max-width: 900px) {
+  .sponsor-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .sponsor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .sponsor-grid .sponsor-logo {
+    height: 104px;
+  }
+}
