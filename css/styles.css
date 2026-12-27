@@ -1157,3 +1157,48 @@ textarea {
 .sponsor-impact-photo {
   margin-bottom: 1.25rem;
 }
+
+/* Build-season gallery: a landscape introduction followed by three portrait photos. */
+.build-season-intro {
+  align-items: center;
+}
+
+.build-season-intro .site-photo {
+  margin: 0;
+}
+
+.build-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+  align-items: start;
+}
+
+.build-photo-grid .site-photo {
+  margin: 0;
+}
+
+.build-photo-grid img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.build-photo-grid .intake-photo img {
+  object-position: center 65%;
+}
+
+@media (max-width: 700px) {
+  .build-photo-grid {
+    grid-template-columns: 1fr;
+  }
+  .build-photo-grid img {
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+}
+
+/* Preserve the homepage hero photograph's intrinsic proportions. */
+.hero .image-panel img {
+  height: auto;
+}
