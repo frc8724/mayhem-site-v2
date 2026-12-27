@@ -1093,3 +1093,8 @@ textarea {
   height: 100%;
   border: 0;
 }
+/* Distinguish our independent educational partner from Mayhem-operated teams. */
+.program-card.partner-card {
+  border-color: var(--teal-dark);
+  background: #f3faf9;
+}
