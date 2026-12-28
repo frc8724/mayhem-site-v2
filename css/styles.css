@@ -1202,3 +1202,33 @@ textarea {
 .hero .image-panel img {
   height: auto;
 }
+
+/* Frame the championship group and FIRST sign, rather than the sky and deck. */
+.sponsor-impact-photo img {
+  aspect-ratio: 2.6 / 1;
+  object-fit: cover;
+  object-position: 50% 82%;
+}
+
+/* Align the two FRC introductory image edges, excluding the caption below
+   the landscape photo. Keep the regular sequential layout on mobile. */
+@media (min-width: 801px) {
+  .frc-intro {
+    align-items: end;
+  }
+
+  .frc-intro .site-photo figcaption {
+    line-height: 1.4;
+  }
+
+  .frc-intro > .image-panel {
+    margin-bottom: 1.76rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .sponsor-impact-photo img {
+    aspect-ratio: 2.25 / 1;
+    object-position: 50% 85%;
+  }
+}
